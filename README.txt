@@ -1,0 +1,1 @@
+V5 preview only. Upload index.html and wallet.js to public repository one-dollar, enable Pages main/root. Reown domain: jwamer-mustafa.github.io. External SDK imports require internet and have not been tested. EVM connection only; Solana manual. No live transfer or confirmation. Do not publish as active fundraising until legal and provider approval and transaction testing.
